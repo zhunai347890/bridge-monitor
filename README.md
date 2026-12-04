@@ -23,7 +23,7 @@ Collect and compare public bridge route data: endpoint reachability, chain-id co
 git clone https://github.com/zhunai347890/bridge-monitor.git
 cd bridge-monitor
 cp .env.example .env
-python src/monitor.py --config examples/endpoints.json
+python src/bridge_monitor.py --config examples/endpoints.json
 ```
 
 ## Configuration
